@@ -118,7 +118,6 @@ Python 3.10+, PyTorch, PyTorch Geometric, scikit-learn, XGBoost, pandas, numpy, 
   title   = {Organization-Aware Hierarchical Federated Graph Learning for Privacy-Preserving
              and Poisoning-Resilient Intrusion Detection across Heterogeneous Internet of Things Networks},
   author  = {Wahab, Sheikh Abdul and Saadia, Ayesha and Tariq, Noshina and Rana, Muhammad Rizwan Rashid},
-  journal = {Computer Modeling in Engineering \& Sciences},
   year    = {2026},
   doi     = {10.32604/cmes.2026.000000}
 }

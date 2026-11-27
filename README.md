@@ -3,13 +3,6 @@
 
 **Organization-Aware Hierarchical Federated Graph Learning for Privacy-Preserving and Poisoning-Resilient Intrusion Detection across Heterogeneous IoT Networks**
 
-Official code for the paper submitted to *CMES (Computer Modeling in Engineering & Sciences)*.
-
-> Sheikh Abdul Wahab†, Ayesha Saadia\*, Noshina Tariq†, Muhammad Rizwan Rashid Rana†
-> † Equal contribution · \* Corresponding author: ayeshasaadia23@gmail.com
-
----
-
 ## Overview
 
 Most federated IoT intrusion-detection studies split **one** benchmark among simulated clients. Real organizations differ far more: different testbeds, tools and feature distributions. FogFed-GRAI is an **edge → fog → cloud** framework where every organization owns a fog node:

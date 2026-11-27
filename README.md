@@ -111,15 +111,4 @@ Saved to Google Drive: tables as **CSV / LaTeX / Excel**, figures as **PNG (300 
 
 Python 3.10+, PyTorch, PyTorch Geometric, scikit-learn, XGBoost, pandas, numpy, matplotlib, kagglehub. All packages are installed automatically in Cell 2.
 
-## Citation
-
-```bibtex
-@article{wahab2026fogfedgrai,
-  title   = {Organization-Aware Hierarchical Federated Graph Learning for Privacy-Preserving
-             and Poisoning-Resilient Intrusion Detection across Heterogeneous Internet of Things Networks},
-  author  = {Wahab, Sheikh Abdul and Saadia, Ayesha and Tariq, Noshina and Rana, Muhammad Rizwan Rashid},
-  year    = {2026},
-  doi     = {10.32604/cmes.2026.000000}
-}
-```
 
